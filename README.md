@@ -1,19 +1,25 @@
+# Password Strength Checker
 
-#!/usr/bin/env python3
+## Project Description
+A beginner-level cybersecurity project developed using Python to evaluate password strength.
 
-from getpass import getpass
+## Features
+- Password length verification
+- Uppercase and lowercase detection
+- Number detection
+- Special character detection
+- Hidden password input
+- Weak, medium and strong password classification
 
-password = getpass("Enter password: ")
+## Technologies Used
+- Python 3
+- Kali Linux
 
-length = len(password) >= 12
-uppercase = any(c.isupper() for c in password)
-lowercase = any(c.islower() for c in password)
-number = any(c.isdigit() for c in password)
-special = any(not c.isalnum() and not c.isspace() for c in password)
+## How to Run
+`python3 password_checker.py`
 
-if length and uppercase and lowercase and number and special:
-    print("Strong password")
-elif length:
-    print("Medium password")
-else:
-    print("Weak password")
+## Limitations
+This tool uses basic rule-based password strength checks and does not detect compromised passwords.
+
+## Author
+Ganesh Reddy
